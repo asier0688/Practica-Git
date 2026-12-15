@@ -5,7 +5,7 @@ la distancia y si es urgente. Se usa en la práctica de Git en equipo.
 
 ## Equipo
 - Alumno 1: Asier
-- Alumno 2: Isa
+- Alumno 2: Isabel
 - Alumno 3: Garazi
 
 ## Cómo probarla
